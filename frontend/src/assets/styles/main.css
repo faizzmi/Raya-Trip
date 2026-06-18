@@ -1,0 +1,85 @@
+﻿@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+
+  html, body {
+    @apply bg-sptr-dark text-white antialiased;
+    min-height: 100dvh;
+    overscroll-behavior: none;
+  }
+
+  body {
+    background:
+      radial-gradient(ellipse 80% 60% at 10% 20%, rgba(132,177,121,0.18) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 80% at 90% 80%, rgba(27,58,45,0.9) 0%, transparent 70%),
+      linear-gradient(160deg, #0f2318 0%, #1B3A2D 50%, #0d1f16 100%);
+    background-attachment: fixed;
+  }
+
+  #app { min-height: 100dvh; }
+}
+
+@layer components {
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+  }
+
+  .glass-strong {
+    background: var(--glass-bg-strong);
+    backdrop-filter: var(--glass-blur-heavy);
+    -webkit-backdrop-filter: var(--glass-blur-heavy);
+    border: 1px solid var(--glass-border-strong);
+    box-shadow: var(--glass-shadow-lg);
+  }
+
+  .nav-glass {
+    background: rgba(15, 35, 24, 0.75);
+    backdrop-filter: blur(28px) saturate(180%);
+    -webkit-backdrop-filter: blur(28px) saturate(180%);
+    border-top: 1px solid rgba(162, 203, 139, 0.15);
+    box-shadow: 0 -4px 30px rgba(0,0,0,0.3);
+  }
+
+  .sidebar-glass {
+    background: rgba(15, 35, 24, 0.6);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    border-right: 1px solid rgba(162, 203, 139, 0.12);
+  }
+
+  .input-glass {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(199, 234, 187, 0.2);
+    @apply rounded-xl text-white placeholder-white/30 outline-none transition-all duration-200;
+  }
+  .input-glass:focus {
+    border-color: rgba(162, 203, 139, 0.6);
+    background: rgba(255,255,255,0.08);
+    box-shadow: 0 0 0 3px rgba(162, 203, 139, 0.12);
+  }
+
+  .nav-active-glow {
+    box-shadow: 0 0 16px rgba(162, 203, 139, 0.4), 0 0 32px rgba(162, 203, 139, 0.15);
+  }
+
+  .page-content {
+    padding-bottom: calc(var(--nav-height) + 1rem);
+  }
+}
+
+@layer utilities {
+  .text-glow { text-shadow: 0 0 20px rgba(162, 203, 139, 0.5); }
+  .border-glass { border-color: var(--glass-border); }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+}

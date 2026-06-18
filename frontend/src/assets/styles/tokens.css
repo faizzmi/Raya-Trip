@@ -1,0 +1,29 @@
+﻿:root {
+  /* SPTR Colour Palette */
+  --sptr-dark: #1B3A2D;
+  --sptr-700: #84B179;
+  --sptr-500: #A2CB8B;
+  --sptr-300: #C7EABB;
+  --sptr-100: #E8F5BD;
+
+  /* Glassmorphism tokens */
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-bg-strong: rgba(255, 255, 255, 0.12);
+  --glass-border: rgba(199, 234, 187, 0.18);
+  --glass-border-strong: rgba(162, 203, 139, 0.35);
+  --glass-blur: blur(20px);
+  --glass-blur-heavy: blur(32px);
+  --glass-shadow: 0 8px 32px rgba(27, 58, 45, 0.4);
+  --glass-shadow-lg: 0 16px 48px rgba(27, 58, 45, 0.5);
+
+  /* Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-pill: 9999px;
+
+  /* Nav */
+  --nav-height: 5rem;
+  --sidebar-width: 260px;
+}
